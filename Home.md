@@ -1,46 +1,161 @@
-# VINTRA
+# 🚛 VINTRA
 
 > Plataforma para coordinar la operación de recolección de residuos sólidos y facilitar el acceso de la ciudadanía a información del servicio.
 
-## Para empezar
+---
 
-- [Qué es VINTRA y cuál es su alcance](https://github.com/Univalle-P-I/VINTRA#qué-es-vintra)
-- [Preparar el entorno de desarrollo](https://github.com/Univalle-P-I/VINTRA/blob/main/CONTRIBUTING.md)
-- [Arquitectura y estado de sus decisiones](https://github.com/Univalle-P-I/VINTRA/blob/main/docs/ARCHITECTURE.md)
-- [Tablero de trabajo](https://github.com/Univalle-P-I/VINTRA/issues)
+## 👋 Bienvenido
 
-## Estado técnico
+VINTRA es una solución tecnológica diseñada para apoyar la gestión operativa de la recolección de residuos sólidos, centralizando información relevante para operadores, administradores y ciudadanía.
 
-Esta Wiki orienta al equipo y enlaza la documentación mantenida en el repositorio. El código actual contiene una aplicación frontend basada en React y Vite y una API basada en NestJS. La API todavía es una base inicial; la presencia de módulos, contratos o diagramas en la documentación no significa que esas funciones estén implementadas.
+Esta Wiki es el punto de entrada principal para consultar documentación técnica, procesos de trabajo, arquitectura y lineamientos del proyecto.
 
-PostgreSQL forma parte del entorno definido en Docker Compose. El modelo funcional y varios contratos siguen sujetos a revisión y aprobación. Antes de tratar una capacidad como disponible, comprueba su implementación y estado en el código, los issues y las decisiones registradas.
+---
 
-## Organización del trabajo
+## 🚀 Inicio rápido
 
-Las células son una forma de distribuir tickets y coordinar responsabilidades; no necesariamente representan módulos independientes del sistema.
+¿Primera vez en el proyecto?
 
-| Célula | Responsabilidad principal |
-| --- | --- |
-| Frontend (incluye UI/UX) | Interfaz, experiencia de usuario e integración con la API. |
-| Backend/API | Reglas de negocio, endpoints, validaciones y coordinación con la base de datos. |
-| Base de Datos | Modelo relacional, integridad, migraciones y consultas. |
-| Integración | Coordinación de contratos y validación de flujos completos entre componentes. |
-| Calidad, DevOps/GitHub y Producto/Coordinación | Pruebas y revisión, repositorio y automatización, organización de tickets, prioridades y criterios de aceptación. |
+### 1. Conoce el proyecto
+- ¿Qué es VINTRA?
+- Alcance y objetivos
+- Problemática que resuelve
 
-Una persona puede colaborar en más de una responsabilidad. Asignen cada ticket a quienes lo realizarán y coordinen las dependencias entre células antes de cerrar el trabajo.
+### 2. Configura tu entorno
+- Instalación de dependencias
+- Configuración local
+- Variables de entorno
+- Docker Compose
 
-## Documentación del repositorio
+### 3. Comprende la arquitectura
+- Visión general del sistema
+- Arquitectura Frontend
+- Arquitectura Backend
+- Base de datos
 
-- [Arquitectura](https://github.com/Univalle-P-I/VINTRA/blob/main/docs/ARCHITECTURE.md)
-- [Decisiones de arquitectura](https://github.com/Univalle-P-I/VINTRA/blob/main/docs/ARCHITECTURE_DECISIONS.md)
-- [Especificación de API](https://github.com/Univalle-P-I/VINTRA/blob/main/docs/API_SPECIFICATION.md)
-- [Arquitectura backend](https://github.com/Univalle-P-I/VINTRA/blob/main/docs/BACKEND_ARCHITECTURE.md)
-- [Diseño de base de datos](https://github.com/Univalle-P-I/VINTRA/blob/main/docs/DATABASE_DESIGN.md)
-- [Guía de Frontend](https://github.com/Univalle-P-I/VINTRA/blob/main/docs/frontend/README.md)
-- [Guía de contribución y Pull Requests](https://github.com/Univalle-P-I/VINTRA/blob/main/CONTRIBUTING.md)
-- [Infraestructura](https://github.com/Univalle-P-I/VINTRA/tree/main/docs/infraestructura)
-- [Gestión del trabajo](https://github.com/Univalle-P-I/VINTRA/blob/main/docs/scrum/README.md)
+### 4. Empieza a colaborar
+- Flujo Git
+- Pull Requests
+- Convenciones del proyecto
+- Gestión de tickets
 
-## Cómo mantener esta Wiki
+---
 
-Usa la Wiki para orientar a integrantes y enlazar recursos. Mantén los detalles técnicos en los documentos del repositorio, que se revisan mediante Pull Request. Cuando una decisión cambie, actualiza primero su fuente oficial y luego corrige los enlaces o el resumen de esta página. No publiques credenciales, tokens, datos personales ni direcciones internas sensibles.
+# 📊 Estado Tecnológico
+
+| Componente | Tecnología |
+|------------|------------|
+| Frontend | React + Vite |
+| Backend | NestJS |
+| Base de Datos | PostgreSQL |
+| Contenedores | Docker Compose |
+| Control de versiones | GitHub |
+| Gestión de trabajo | GitHub Issues |
+
+---
+
+# 🏗️ Arquitectura General
+
+La solución está compuesta por una aplicación Frontend desarrollada en React y Vite, una API basada en NestJS y una base de datos PostgreSQL ejecutada mediante Docker Compose para facilitar la portabilidad y el despliegue local.
+
+> ⚠️ Importante:
+>
+> La existencia de diagramas, contratos o documentación no implica que una funcionalidad esté implementada. Siempre validar el estado real en el código fuente, Issues activos y Pull Requests aprobados.
+
+---
+
+# 👥 Organización del Equipo
+
+El proyecto se organiza por células de trabajo para facilitar la distribución de actividades y la colaboración entre áreas.
+
+| Célula | Responsabilidad |
+|---------|---------|
+| 🎨 Frontend | Interfaces de usuario, experiencia de usuario e integración con API |
+| ⚙️ Backend/API | Reglas de negocio, endpoints y validaciones |
+| 🗄️ Base de Datos | Diseño, migraciones e integridad de datos |
+| 🔗 Integración | Validación de contratos y flujo entre componentes |
+| ✅ Calidad | Pruebas funcionales y validación |
+| 🚀 DevOps | Automatización y soporte del repositorio |
+| 📋 Producto | Priorización, planeación y seguimiento |
+
+> Un integrante puede participar en una o varias células según las necesidades del proyecto.
+
+---
+
+# 📚 Documentación
+
+## Desarrollo
+
+| Documento | Descripción |
+|------------|------------|
+| Frontend | Estructura, componentes y buenas prácticas |
+| Backend/API | Arquitectura y servicios |
+| Base de Datos | Modelo de datos y relaciones |
+| API Specification | Contratos y endpoints |
+
+## Arquitectura
+
+| Documento | Descripción |
+|------------|------------|
+| Arquitectura General | Vista global del sistema |
+| Arquitectura Backend | Diseño de servicios y módulos |
+| Decisiones Técnicas | ADR y decisiones arquitectónicas |
+
+## Operación
+
+| Documento | Descripción |
+|------------|------------|
+| Infraestructura | Recursos y configuración |
+| Calidad e Integración | Estrategias de validación |
+| Pull Requests | Flujo de revisión y aprobación |
+
+## Gestión
+
+| Documento | Descripción |
+|------------|------------|
+| Scrum | Ceremonias y organización |
+| Issues | Gestión de tareas |
+| Decisiones Pendientes | Temas en análisis |
+
+---
+
+# 🔗 Accesos Rápidos
+
+- Arquitectura
+- API Specification
+- Base de Datos
+- Frontend
+- Infraestructura
+- Pull Requests
+- Issues
+- Scrum
+
+---
+
+# ✅ Buenas Prácticas
+
+- Mantener la documentación alineada con el código.
+- Actualizar documentación mediante Pull Request.
+- Utilizar Issues para seguimiento de actividades.
+- Registrar decisiones técnicas importantes.
+- Evitar información sensible dentro de la Wiki.
+- Mantener las páginas simples y actualizadas.
+
+---
+
+# 📝 Mantenimiento de la Wiki
+
+La Wiki funciona como una guía de navegación y consulta.
+
+Cuando un documento cambie:
+
+1. Actualizar primero la documentación fuente.
+2. Crear o actualizar el Pull Request correspondiente.
+3. Aprobar el cambio.
+4. Actualizar los enlaces o resúmenes de esta Wiki.
+
+---
+
+# 🎯 Objetivo
+
+Centralizar el conocimiento del proyecto VINTRA, facilitar la incorporación de nuevos integrantes y mantener una fuente única de consulta técnica y funcional para todo el equipo.
