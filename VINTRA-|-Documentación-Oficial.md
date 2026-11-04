@@ -4,165 +4,167 @@
 
 ---
 
-## Visión General
+## Descripción General
 
-VINTRA centraliza la gestión operativa de la recolección de residuos sólidos, permitiendo organizar procesos, consultar información y facilitar la coordinación entre los diferentes actores involucrados.
+VINTRA es una solución tecnológica diseñada para apoyar la coordinación operativa de la recolección de residuos sólidos, optimizando la gestión de rutas, el seguimiento operativo y la comunicación con la ciudadanía.
 
-Esta Wiki concentra la documentación funcional, técnica y operativa del proyecto.
-
----
-
-## Navegación rápida
-
-<table>
-<tr>
-<td width="33%">
-
-### Producto
-
-- Alcance
-- Objetivos
-- Casos de uso
-- Contexto del proyecto
-
-</td>
-
-<td width="33%">
-
-### Desarrollo
-
-- Entorno de desarrollo
-- Frontend
-- Backend y API
-- Base de datos
-
-</td>
-
-<td width="33%">
-
-### Operación
-
-- Infraestructura
-- Despliegue
-- Calidad
-- Integración
-
-</td>
-</tr>
-</table>
+Esta Wiki centraliza la documentación técnica, funcional y operativa del proyecto.
 
 ---
 
-## Mapa del Proyecto
+# Arquitectura Resumida
 
-```text
-                  VINTRA
-                     │
-     ┌───────────────┼───────────────┐
-     │               │               │
-  Frontend        Backend       Base de Datos
- (React)         (NestJS)      (PostgreSQL)
-     │               │               │
-     └──────────── API ──────────────┘
+```mermaid
+flowchart TD
+
+    A[VINTRA<br/>Plataforma de Gestión de Residuos]
+
+    A --> B[Gestión de Rutas]
+    A --> C[Tracking y Geolocalización]
+    A --> D[Comunicación Ciudadana]
+
+    B --> E[Backend<br/>REST API]
+    C --> E
+    D --> E
+
+    E --> F[(PostgreSQL)]
+    E --> G[Servicios Geográficos]
+    E --> H[Notificaciones y Alertas]
+
+    I[Frontend<br/>Dashboard y Mapa]
+    I --> E
+
+    I --> J[Operador]
+    I --> K[Administrador]
+    I --> L[Ciudadanía]
+
+    M[GitHub]
+    N[GitHub Actions]
+    O[VPS / Despliegue]
+
+    M --> N
+    N --> O
 ```
 
 ---
 
-## Estado Tecnológico
+# Acceso Rápido
 
-| Categoría | Tecnología |
+| Sección | Descripción |
+|----------|------------|
+| Producto y Alcance | Objetivos, alcance y visión del proyecto |
+| Arquitectura | Diseño general y decisiones técnicas |
+| Entorno de Desarrollo | Configuración inicial del proyecto |
+| Frontend | Componentes y estructura visual |
+| Backend y API | Servicios, módulos y endpoints |
+| Base de Datos | Modelo relacional y diseño |
+| Infraestructura | Despliegue y configuración |
+| Pull Requests | Flujo de contribución |
+| Gestión del Trabajo | Organización y seguimiento |
+
+---
+
+# Tecnología Utilizada
+
+| Componente | Tecnología |
 |------------|------------|
 | Frontend | React + Vite |
 | Backend | NestJS |
 | Base de Datos | PostgreSQL |
-| Contenedores | Docker Compose |
-| Repositorio | GitHub |
-| Gestión | GitHub Issues |
+| Infraestructura | Docker Compose |
+| Control de Versiones | GitHub |
+| Integración Continua | GitHub Actions |
 
 ---
 
-## Documentación Principal
+# Flujo de Trabajo
 
-### Arquitectura
-| Documento | Descripción |
-|------------|------------|
-| Arquitectura General | Vista global del sistema |
-| Arquitectura Backend | Componentes y módulos |
-| Decisiones Técnicas | Registro de decisiones |
+```mermaid
+flowchart LR
 
-### Desarrollo
-| Documento | Descripción |
-|------------|------------|
-| Frontend | Componentes y estructura |
-| API | Endpoints y contratos |
-| Base de Datos | Modelo relacional |
-| Contribución | Flujo de trabajo |
-
-### Operación
-| Documento | Descripción |
-|------------|------------|
-| Infraestructura | Servicios y configuración |
-| Integración | Coordinación entre módulos |
-| Calidad | Estándares y validaciones |
-
----
-
-## Flujo de Trabajo
-
-```text
-Issue
-  │
-  ▼
-Rama de trabajo
-  │
-  ▼
-Desarrollo
-  │
-  ▼
-Pull Request
-  │
-  ▼
-Revisión
-  │
-  ▼
-Aprobación
-  │
-  ▼
-Integración
+A[Issue] --> B[Branch]
+B --> C[Desarrollo]
+C --> D[Pull Request]
+D --> E[Revisión]
+E --> F[Aprobación]
+F --> G[Merge]
+G --> H[Deploy]
 ```
 
 ---
 
-## Responsabilidades
+# Organización del Proyecto
 
-| Área | Enfoque |
-|--------|------------|
-| Frontend | Interfaz y experiencia de usuario |
-| Backend | Reglas de negocio y servicios |
-| Base de Datos | Persistencia e integridad |
+| Área | Responsabilidad |
+|---------|---------|
+| Frontend | Desarrollo de interfaces y experiencia de usuario |
+| Backend/API | Implementación de reglas de negocio y servicios |
+| Base de Datos | Diseño y administración de datos |
 | Integración | Comunicación entre componentes |
-| Calidad | Validación y pruebas |
+| Calidad | Pruebas y aseguramiento de calidad |
 | DevOps | Automatización y despliegue |
-| Producto | Planeación y priorización |
+| Producto | Gestión y priorización de requerimientos |
 
 ---
 
-## Consideraciones
+# Estado Técnico
 
-> La documentación puede contener funcionalidades en análisis o desarrollo. Antes de asumir que una característica se encuentra disponible, verificar su implementación en el código fuente y en los Pull Requests aprobados.
-
----
-
-## Mantenimiento de la Wiki
-
-- Mantener la documentación alineada con el código.
-- Actualizar cambios mediante Pull Request.
-- Registrar decisiones importantes.
-- Revisar enlaces periódicamente.
-- Evitar la publicación de información sensible.
+| Componente | Estado |
+|------------|---------|
+| Frontend | Activo |
+| Backend | Activo |
+| Base de Datos | Activo |
+| Infraestructura | Activa |
+| Documentación | En actualización |
 
 ---
 
-## Objetivo
+# Documentación Principal
 
-Mantener una fuente única de información que facilite la incorporación de nuevos integrantes, la comprensión de la solución y la colaboración entre los equipos de trabajo.
+### Arquitectura
+
+- Arquitectura General
+- Decisiones de Arquitectura
+- Arquitectura Backend
+
+### Desarrollo
+
+- Guía Frontend
+- Especificación API
+- Diseño de Base de Datos
+- Guía de Contribución
+
+### Operación
+
+- Infraestructura
+- Calidad e Integración
+- Despliegue
+
+### Gestión
+
+- Scrum
+- Gestión del Trabajo
+- Pull Requests
+- Decisiones Pendientes
+
+---
+
+# Consideraciones
+
+> La documentación puede describir funcionalidades en análisis, diseño o desarrollo. Antes de asumir que una funcionalidad está disponible, valide su implementación en el código fuente, Issues activos y Pull Requests aprobados.
+
+---
+
+# Mantenimiento de la Wiki
+
+1. Actualizar primero la documentación fuente.
+2. Registrar cambios mediante Pull Request.
+3. Mantener actualizados los enlaces.
+4. Verificar consistencia con el código.
+5. Evitar la publicación de información sensible.
+
+---
+
+# Objetivo
+
+Mantener una fuente única de información para facilitar la incorporación de nuevos integrantes, promover la colaboración entre equipos y garantizar la disponibilidad de documentación actualizada del proyecto VINTRA.
