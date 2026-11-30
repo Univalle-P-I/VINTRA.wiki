@@ -1,170 +1,51 @@
-# VINTRA
+# VINTRA | Documentación Oficial
 
-> Plataforma para coordinar la operación de recolección de residuos sólidos y facilitar el acceso de la ciudadanía a información del servicio.
+VINTRA es una plataforma para apoyar la gestión y planeación de la operación de recolección de residuos sólidos. Esta Wiki ofrece una guía de entrada; los contratos y decisiones técnicas se mantienen en la documentación versionada del repositorio.
 
----
+## Alcance
 
-## Descripción General
+La fase actual se enfoca en la gestión interna desde la empresa prestadora del servicio. Las capacidades de campo y ciudadanía son etapas posteriores, salvo que se indique que una función ya está implementada y comprobada.
 
-VINTRA es una solución tecnológica diseñada para apoyar la coordinación operativa de la recolección de residuos sólidos, optimizando la gestión de rutas, el seguimiento operativo y la comunicación con la ciudadanía.
+## Acceso rápido
 
-Esta Wiki centraliza la documentación técnica, funcional y operativa del proyecto.
+| Página | Contenido |
+| --- | --- |
+| [Proyecto y alcance](Producto-y-alcance) | Problema, propuesta de valor y alcance por etapas. |
+| [Organización y responsabilidades](Organizacion-y-responsabilidades) | Áreas, colaboración y prorrateo del esfuerzo. |
+| [Tablero de tareas](Tablero-de-tareas) | Flujo, campos y criterios de cierre. |
+| [Casos de uso](Casos-de-uso) | Actores y flujo principal de planeación. |
+| [Arquitectura](Arquitectura) | Componentes, contratos y límites de integración. |
+| [MER](MER) | Modelo entidad-relación resumido. |
+| [Infraestructura y despliegue](Infraestructura-y-despliegue) | Entornos y diagrama de despliegue. |
+| [Calidad e integración](Calidad-e-integracion) | Evidencias, revisiones y pendientes. |
 
----
+## Entornos
 
-# Arquitectura Resumida
+- [Principal — versión definitiva](https://vintra.qsuene.com)
+- [Equipo — desarrollo](https://vintra.qsuene.com/dev)
 
-```mermaid
-flowchart TD
+Comprobar disponibilidad, commit desplegado y datos de demostración antes de presentar.
 
-    A[VINTRA<br/>Plataforma de Gestión de Residuos]
-
-    A --> B[Gestión de Rutas]
-    A --> C[Tracking y Geolocalización]
-    A --> D[Comunicación Ciudadana]
-
-    B --> E[Backend<br/>REST API]
-    C --> E
-    D --> E
-
-    E --> F[(PostgreSQL)]
-    E --> G[Servicios Geográficos]
-    E --> H[Notificaciones y Alertas]
-
-    I[Frontend<br/>Dashboard y Mapa]
-    I --> E
-
-    I --> J[Operador]
-    I --> K[Administrador]
-    I --> L[Ciudadanía]
-
-    M[GitHub]
-    N[GitHub Actions]
-    O[VPS / Despliegue]
-
-    M --> N
-    N --> O
-```
-
----
-
-# Acceso Rápido
-
-| Sección | Descripción |
-|----------|------------|
-| Producto y Alcance | Objetivos, alcance y visión del proyecto |
-| Arquitectura | Diseño general y decisiones técnicas |
-| Entorno de Desarrollo | Configuración inicial del proyecto |
-| Frontend | Componentes y estructura visual |
-| Backend y API | Servicios, módulos y endpoints |
-| Base de Datos | Modelo relacional y diseño |
-| Infraestructura | Despliegue y configuración |
-| Pull Requests | Flujo de contribución |
-| Gestión del Trabajo | Organización y seguimiento |
-
----
-
-# Tecnología Utilizada
+## Stack documentado
 
 | Componente | Tecnología |
-|------------|------------|
+| --- | --- |
 | Frontend | React + Vite |
 | Backend | NestJS |
-| Base de Datos | PostgreSQL |
-| Infraestructura | Docker Compose |
-| Control de Versiones | GitHub |
-| Integración Continua | GitHub Actions |
+| Datos | PostgreSQL + PostGIS |
+| Acceso a datos | TypeORM |
+| CI | GitHub Actions |
 
----
+## Fuentes técnicas
 
-# Flujo de Trabajo
+- [Índice de documentación](https://github.com/Univalle-P-I/VINTRA/blob/develop/docs/README.md)
+- [Modelado funcional](https://github.com/Univalle-P-I/VINTRA/blob/develop/docs/modelado/README.md)
+- [Diseño de base de datos](https://github.com/Univalle-P-I/VINTRA/blob/develop/docs/base-de-datos/README.md)
+- [Especificación de la API](https://github.com/Univalle-P-I/VINTRA/blob/develop/docs/API_SPECIFICATION.md)
+- [Arquitectura](https://github.com/Univalle-P-I/VINTRA/blob/develop/docs/arquitectura/README.md)
+- [Infraestructura VPS](https://github.com/Univalle-P-I/VINTRA/blob/develop/docs/infraestructura/VPS.md)
+- [Contribución al proyecto](https://github.com/Univalle-P-I/VINTRA/blob/develop/CONTRIBUTING.md)
 
-```mermaid
-flowchart LR
+## Mantenimiento
 
-A[Issue] --> B[Branch]
-B --> C[Desarrollo]
-C --> D[Pull Request]
-D --> E[Revisión]
-E --> F[Aprobación]
-F --> G[Merge]
-G --> H[Deploy]
-```
-
----
-
-# Organización del Proyecto
-
-| Área | Responsabilidad |
-|---------|---------|
-| Frontend | Desarrollo de interfaces y experiencia de usuario |
-| Backend/API | Implementación de reglas de negocio y servicios |
-| Base de Datos | Diseño y administración de datos |
-| Integración | Comunicación entre componentes |
-| Calidad | Pruebas y aseguramiento de calidad |
-| DevOps | Automatización y despliegue |
-| Producto | Gestión y priorización de requerimientos |
-
----
-
-# Estado Técnico
-
-| Componente | Estado |
-|------------|---------|
-| Frontend | Activo |
-| Backend | Activo |
-| Base de Datos | Activo |
-| Infraestructura | Activa |
-| Documentación | En actualización |
-
----
-
-# Documentación Principal
-
-### Arquitectura
-
-- Arquitectura General
-- Decisiones de Arquitectura
-- Arquitectura Backend
-
-### Desarrollo
-
-- Guía Frontend
-- Especificación API
-- Diseño de Base de Datos
-- Guía de Contribución
-
-### Operación
-
-- Infraestructura
-- Calidad e Integración
-- Despliegue
-
-### Gestión
-
-- Scrum
-- Gestión del Trabajo
-- Pull Requests
-- Decisiones Pendientes
-
----
-
-# Consideraciones
-
-> La documentación puede describir funcionalidades en análisis, diseño o desarrollo. Antes de asumir que una funcionalidad está disponible, valide su implementación en el código fuente, Issues activos y Pull Requests aprobados.
-
----
-
-# Mantenimiento de la Wiki
-
-1. Actualizar primero la documentación fuente.
-2. Registrar cambios mediante Pull Request.
-3. Mantener actualizados los enlaces.
-4. Verificar consistencia con el código.
-5. Evitar la publicación de información sensible.
-
----
-
-# Objetivo
-
-Mantener una fuente única de información para facilitar la incorporación de nuevos integrantes, promover la colaboración entre equipos y garantizar la disponibilidad de documentación actualizada del proyecto VINTRA.
+Actualizar primero la fuente técnica del repositorio y luego esta Wiki. Confirmar enlaces y diagramas, reportar validaciones reales y no publicar secretos. La Wiki puede describir diseño o propuesta: verificar en código, despliegues y pruebas antes de afirmar que una capacidad está disponible.
