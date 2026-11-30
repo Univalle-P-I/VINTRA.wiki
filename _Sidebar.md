@@ -1,15 +1,27 @@
 ## VINTRA
 
-- [Inicio](Home)
-- [Producto y alcance](Producto-y-alcance)
-- [Arquitectura](Arquitectura)
-- [Entorno de desarrollo](Entorno-de-desarrollo)
-- [Frontend](Frontend)
-- [Backend y API](Backend-y-API)
-- [Base de datos](Base-de-datos)
-- [Flujo de trabajo y Pull Requests](Flujo-de-trabajo)
-- [Calidad e integración](Calidad-e-integracion)
-- [Infraestructura y despliegue](Infraestructura-y-despliegue)
-- [Decisiones y pendientes](Decisiones-y-pendientes)
+- [Inicio](VINTRA)
+- [Proyecto y alcance](Producto-y-alcance)
 
-> Mantener estas páginas breves y enlazadas a la documentación versionada del repositorio. No crear páginas para temas que aún no tengan contenido confirmado.
+## Gestión del proyecto
+
+- [Organización y responsabilidades](Organizacion-y-responsabilidades)
+- [Tablero de tareas](Tablero-de-tareas)
+
+## Diseño del sistema
+
+- [Casos de uso](Casos-de-uso)
+- [Arquitectura](Arquitectura)
+- [Modelo entidad-relación (MER)](MER)
+
+## Operación y calidad
+
+- [Infraestructura y despliegue](Infraestructura-y-despliegue)
+- [Calidad e integración](Calidad-e-integracion)
+
+## Referencias
+
+- [Documentación oficial](https://github.com/Univalle-P-I/VINTRA/wiki/VINTRA-%7C-Documentaci%C3%B3n-Oficial)
+- [Documentación técnica del repositorio](https://github.com/Univalle-P-I/VINTRA/tree/develop/docs)
+
+> La documentación describe el estado conocido del proyecto. Validar la implementación y el entorno antes de comunicar una capacidad como disponible.
