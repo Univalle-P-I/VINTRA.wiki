@@ -1,6 +1,6 @@
 ## VINTRA
 
-- [Inicio](VINTRA)
+- [Inicio](Home)
 - [Proyecto y alcance](Producto-y-alcance)
 
 ## Gestión del proyecto
