@@ -79,4 +79,4 @@ flowchart TD
 - [Guía VPS](https://github.com/Univalle-P-I/VINTRA/blob/develop/docs/infraestructura/VPS.md)
 - [Jenkins: CI/CD, credenciales, despliegue y reversión](https://github.com/Univalle-P-I/VINTRA/blob/develop/docs/infraestructura/JENKINS.md)
 - [Docker Compose local](https://github.com/Univalle-P-I/VINTRA/blob/develop/docker-compose.yml)
-- [Calidad, integración y pendientes de entrega](https://github.com/Univalle-P-I/VINTRA/wiki/Calidad-e-integracion)
+- [Calidad, integración y pendientes de entrega](https://github.com/Univalle-P-I/VINTRA/wiki/Calidad-e-integraci%C3%B3n)
