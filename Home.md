@@ -22,7 +22,7 @@ Estas cuentas son datos ficticios del seeder de desarrollo. Solo se crean en una
 | `operador@vintra.test` | Operador | Desarrollo local |
 | `conductor@vintra.test` | Conductor | Desarrollo local |
 
-La guía de [usuarios semilla y configuración local](https://github.com/Univalle-P-I/VINTRA/blob/develop/database/README.md#usuarios-de-prueba) documenta cómo habilitarlos. Sus claves fijas son solo para desarrollo y no deben reutilizarse en un servidor. Las credenciales de staging y de Jenkins se entregan por un canal privado del equipo; no se publican en esta Wiki.
+La guía de [usuarios semilla y configuración local](https://github.com/Univalle-P-I/VINTRA/blob/develop/database/README.md#usuarios-de-prueba) documenta cómo habilitarlos. Las tres cuentas comparten la contraseña `admin_prueba` y solo deben usarse para desarrollo local; no reutilices esta clave en staging ni producción. Las credenciales de staging y de Jenkins se entregan por un canal privado del equipo y no se publican en esta Wiki.
 
 ### Evidencia reciente de CI
 
