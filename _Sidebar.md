@@ -17,7 +17,7 @@
 ## Operación y calidad
 
 - [Infraestructura y despliegue](Infraestructura-y-despliegue)
-- [Calidad e integración](Calidad-e-integracion)
+- [Calidad e integración](https://github.com/Univalle-P-I/VINTRA/wiki/Calidad-e-integraci%C3%B3n)
 
 ## Referencias
 
