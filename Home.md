@@ -29,7 +29,7 @@ La guía de [usuarios semilla y configuración local](https://github.com/Univall
 - Jenkins, build **#8** de **develop**: resultado **SUCCESS** para el commit [e40633a](https://github.com/Univalle-P-I/VINTRA/commit/e40633adb32f55dfd0026af999ae64ff879bfbfb). La [entrada de Jenkins](https://cintra.qsuene.com) requiere iniciar sesión.
 - [GitHub Actions CI, run #900](https://github.com/Univalle-P-I/VINTRA/actions/runs/47708643558): **success** para el mismo commit.
 
-Estos resultados verifican la canalización para ese commit; no sustituyen la aceptación funcional de la demo. Consulta [Calidad, integración y pendientes](https://github.com/Univalle-P-I/VINTRA/wiki/Calidad-e-integracion).
+Estos resultados verifican la canalización para ese commit; no sustituyen la aceptación funcional de la demo. Consulta [Calidad, integración y pendientes](https://github.com/Univalle-P-I/VINTRA/wiki/Calidad-e-integraci%C3%B3n).
 
 ## Qué es VINTRA
 
@@ -44,7 +44,7 @@ VINTRA es una plataforma web para apoyar la gestión y planeación de la operaci
 - [Arquitectura](https://github.com/Univalle-P-I/VINTRA/wiki/Arquitectura)
 - [Modelo entidad-relación (MER)](https://github.com/Univalle-P-I/VINTRA/wiki/MER)
 - [Infraestructura y despliegue](https://github.com/Univalle-P-I/VINTRA/wiki/Infraestructura-y-despliegue)
-- [Calidad, integración y pendientes](https://github.com/Univalle-P-I/VINTRA/wiki/Calidad-e-integracion)
+- [Calidad, integración y pendientes](https://github.com/Univalle-P-I/VINTRA/wiki/Calidad-e-integraci%C3%B3n)
 - [Documentación oficial y referencias técnicas](https://github.com/Univalle-P-I/VINTRA/wiki/VINTRA-%7C-Documentaci%C3%B3n-Oficial)
 
 ## Documentación técnica
