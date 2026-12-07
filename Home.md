@@ -3,26 +3,49 @@
 > **Coordinación de rutas e información clara para la recolección de residuos.**  
 > Proyecto piloto para Buenaventura, Colombia.
 
-VINTRA es una plataforma web para apoyar la gestión y planeación de la operación de recolección de residuos sólidos. Su propuesta de valor es organizar desde la empresa prestadora recursos, horarios y rutas. Esta primera fase se concentra en la gestión interna; las funciones para personal de campo y ciudadanía se consideran etapas posteriores cuando aún no están implementadas.
+## Acceso rápido
 
-## Entornos
-
-| Entorno | Uso | Enlace |
+| Servicio | Enlace | Uso y acceso |
 | --- | --- | --- |
-| Principal | Versión definitiva para presentación | [vintra.qsuene.com](https://vintra.qsuene.com) |
-| Equipo / desarrollo | Versión de trabajo y revisión | [vintra.qsuene.com/dev](https://vintra.qsuene.com/dev) |
+| Aplicación principal | [vintra.qsuene.com](https://vintra.qsuene.com) | Entorno principal para presentación. |
+| Staging del equipo | [vintra.qsuene.com/dev](https://vintra.qsuene.com/dev) | Revisión del trabajo de **develop**; entrar con una cuenta asignada por el equipo. |
+| Jenkins | [cintra.qsuene.com](https://cintra.qsuene.com) | CI/CD; requiere iniciar sesión con una cuenta habilitada por el administrador. |
+| Código en integración | [Rama develop](https://github.com/Univalle-P-I/VINTRA/tree/develop) | Fuente del entorno de staging. |
 
-## Explora la Wiki
+### Cuentas de prueba locales
 
-- [Proyecto y propuesta de valor](Producto-y-alcance)
-- [Organización y responsabilidades](Organizacion-y-responsabilidades)
-- [Tablero de tareas](Tablero-de-tareas)
-- [Casos de uso](Casos-de-uso)
-- [Arquitectura](Arquitectura)
-- [Modelo entidad-relación (MER)](MER)
-- [Infraestructura y despliegue](Infraestructura-y-despliegue)
-- [Calidad, evidencias y pendientes](Calidad-e-integracion)
-- [Documentación oficial y referencias técnicas](VINTRA-%7C-Documentaci%C3%B3n-Oficial)
+Estas cuentas son datos ficticios del seeder de desarrollo. Solo se crean en una base local desechable cuando se habilita expresamente **VINTRA_ENABLE_DEV_SEEDERS=true**; no se deben habilitar en staging ni producción.
+
+| Usuario | Rol | Entorno válido |
+| --- | --- | --- |
+| **admin@vintra.test** | Administrador | Desarrollo local |
+| **operador@vintra.test** | Operador | Desarrollo local |
+| **conductor@vintra.test** | Conductor | Desarrollo local |
+
+La guía de [usuarios semilla y configuración local](https://github.com/Univalle-P-I/VINTRA/blob/develop/database/README.md#usuarios-de-prueba) documenta cómo habilitarlos. Sus claves fijas son solo para desarrollo y no deben reutilizarse en un servidor. Las credenciales de staging y de Jenkins se entregan por un canal privado del equipo; no se publican en esta Wiki.
+
+### Evidencia reciente de CI
+
+- Jenkins, build **#8** de **develop**: resultado **SUCCESS** para el commit [e40633a](https://github.com/Univalle-P-I/VINTRA/commit/e40633adb32f55dfd0026af999ae64ff879bfbfb). La [entrada de Jenkins](https://cintra.qsuene.com) requiere iniciar sesión.
+- [GitHub Actions CI, run #900](https://github.com/Univalle-P-I/VINTRA/actions/runs/47708643558): **success** para el mismo commit.
+
+Estos resultados verifican la canalización para ese commit; no sustituyen la aceptación funcional de la demo. Consulta [Calidad, integración y pendientes](https://github.com/Univalle-P-I/VINTRA/wiki/Calidad-e-integracion).
+
+## Qué es VINTRA
+
+VINTRA es una plataforma web para apoyar la gestión y planeación de la operación de recolección de residuos sólidos en Buenaventura. La fase actual se concentra en la gestión interna de recursos, horarios, rutas y asignaciones. Las capacidades para personal de campo y ciudadanía, el GPS en tiempo real y las notificaciones solo deben presentarse como disponibles cuando estén implementadas y verificadas.
+
+## Navegación de la Wiki
+
+- [Proyecto y propuesta de valor](https://github.com/Univalle-P-I/VINTRA/wiki/Producto-y-alcance)
+- [Organización y responsabilidades](https://github.com/Univalle-P-I/VINTRA/wiki/Organizacion-y-responsabilidades)
+- [Tablero de tareas](https://github.com/Univalle-P-I/VINTRA/wiki/Tablero-de-tareas)
+- [Casos de uso](https://github.com/Univalle-P-I/VINTRA/wiki/Casos-de-uso)
+- [Arquitectura](https://github.com/Univalle-P-I/VINTRA/wiki/Arquitectura)
+- [Modelo entidad-relación (MER)](https://github.com/Univalle-P-I/VINTRA/wiki/MER)
+- [Infraestructura y despliegue](https://github.com/Univalle-P-I/VINTRA/wiki/Infraestructura-y-despliegue)
+- [Calidad, integración y pendientes](https://github.com/Univalle-P-I/VINTRA/wiki/Calidad-e-integracion)
+- [Documentación oficial y referencias técnicas](https://github.com/Univalle-P-I/VINTRA/wiki/VINTRA-%7C-Documentaci%C3%B3n-Oficial)
 
 ## Documentación técnica
 
@@ -31,5 +54,6 @@ VINTRA es una plataforma web para apoyar la gestión y planeación de la operaci
 - [Diseño de base de datos](https://github.com/Univalle-P-I/VINTRA/blob/develop/docs/base-de-datos/README.md)
 - [Especificación de API](https://github.com/Univalle-P-I/VINTRA/blob/develop/docs/API_SPECIFICATION.md)
 - [Infraestructura VPS](https://github.com/Univalle-P-I/VINTRA/blob/develop/docs/infraestructura/VPS.md)
+- [Jenkins: CI/CD, accesos y reversión](https://github.com/Univalle-P-I/VINTRA/blob/develop/docs/infraestructura/JENKINS.md)
 
-Antes de una sustentación, comprobar que ambos entornos responden y mostrar solo capacidades y datos que se hayan verificado.
+Antes de presentar, verifica que el entorno y la cuenta estén disponibles, registra el commit que se mostrará y limita la demo a capacidades comprobadas con datos ficticios.
