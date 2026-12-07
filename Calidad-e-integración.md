@@ -17,9 +17,9 @@
 
 | Usuario | Rol | Disponibilidad documentada |
 | --- | --- | --- |
-| admin@vintra.test | Administrador | Seeder de desarrollo local |
-| operador@vintra.test | Operador | Seeder de desarrollo local |
-| conductor@vintra.test | Conductor | Seeder de desarrollo local |
+| `admin@vintra.test` | Administrador | Seeder de desarrollo local |
+| `operador@vintra.test` | Operador | Seeder de desarrollo local |
+| `conductor@vintra.test` | Conductor | Seeder de desarrollo local |
 
 Estos usuarios se crean únicamente si se activa `VINTRA_ENABLE_DEV_SEEDERS=true` en una base local desechable. No habilitar seeders ni reutilizar estas cuentas en staging o producción. La contraseña y el acceso remoto se coordinan por un canal privado con el responsable. Las cuentas web de Jenkins también las habilita su administrador. La identidad `jenkins_ci` es de servicio en el VPS, no una cuenta de inicio de sesión de Jenkins; `vintra_deploy` y `vintra-vps-deploy` corresponden al despliegue restringido.
 
@@ -33,7 +33,17 @@ Estos usuarios se crean únicamente si se activa `VINTRA_ENABLE_DEV_SEEDERS=true
 | VIN-036 · Issue #87 | Abierto, estado Todo | Falta dejar guion y resultado por criterio, registrar entorno/commit y demostrar repetibilidad |
 | VIN-039 · Issue #90 | Abierto, estado Todo | La entrega completa sigue pendiente |
 
-No se identificó evidencia de una GitHub Release o etiqueta formal asociada a esa demostración. Jenkins reporta el SHA del commit y las imágenes de CI usan el SHA completo; para la entrega debe anotarse también el entorno y el resultado real del despliegue. La PR de planificación [#98](https://github.com/Univalle-P-I/VINTRA/pull/98) aparece cerrada sin merge; no representa un despliegue de staging.
+## Dependencias y planificación
+
+| Elemento | Estado al 6 de diciembre de 2026 | Efecto para VIN-039 |
+| --- | --- | --- |
+| VIN-002 · Issue [#54](https://github.com/Univalle-P-I/VINTRA/issues/54) | Cerrado | Stack y arquitectura aprobados |
+| VIN-016 · Issue [#68](https://github.com/Univalle-P-I/VINTRA/issues/68) | Cerrado | Entorno local reproducible |
+| VIN-017 · Issue [#69](https://github.com/Univalle-P-I/VINTRA/issues/69) | Cerrado | CI mínimo implementado |
+| VIN-036 · Issue [#87](https://github.com/Univalle-P-I/VINTRA/issues/87) | Abierto | Aceptación integrada pendiente |
+| PR de planificación [#98](https://github.com/Univalle-P-I/VINTRA/pull/98) | Cerrada sin merge | No despliega staging ni satisface la aceptación funcional |
+
+No se identificó evidencia de una GitHub Release o etiqueta formal asociada a esta demostración. Jenkins reporta el SHA del commit y las imágenes de CI usan el SHA completo; para la entrega debe anotarse también el entorno y el resultado real del despliegue.
 
 ## Guion de aceptación del despacho
 
